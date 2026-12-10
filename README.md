@@ -59,17 +59,17 @@ class AIEngineer:
 
 | Project | Description | Technologies |
 |---|---|---|
-| 🔹 **[Neural Archaeology]** | [A system that attempts to reconstruct a neural network's internal thought process during a prediction.] | `[TECH 1]` `[TECH 2]` |
-| 🔹 **[Digital Fossils]** | [A tool that preserves the history of AI models.] | `[TECH 1]` `[TECH 2]` |
+|  **[Neural Archaeology]** | [A system that attempts to reconstruct a neural network's internal thought process during a prediction.] | `[PyTorch]` `[Transformers]` `[Mechanistic Interpretability]` `[Python]` |
+|  **[Digital Fossils]** | [A tool that preserves the history of AI models.] | `[MLflow]` `[PyTorch]` `[embeddings]` `[databases]` |
 
 ---
 
 ## 🏆 Certifications
 
-- 🎓 **Machine Learning Specialization / CS229** — Stanford University, 2026
-- 🎓 **CS50's Introduction to AI with Python** — Harvard University, 2026
-- 🎓 **Introduction to Deep Learning (6.S191)** — MIT, 2026
-- 🎓 **Elements of AI** — University of Helsinki, 2026
+- 🎓 **Machine Learning Specialization / CS229** — Stanford University, 2027
+- 🎓 **CS50's Introduction to AI with Python** — Harvard University, 2027
+- 🎓 **Introduction to Deep Learning (6.S191)** — MIT, 2027
+- 🎓 **Elements of AI** — University of Helsinki, 2027
 
 ---
 
