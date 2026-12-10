@@ -38,7 +38,7 @@ class AIEngineer:
 
 ---
 
-## 🧠 Stack & Tools
+## Stack & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -55,7 +55,7 @@ class AIEngineer:
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description | Technologies |
 |---|---|---|
@@ -64,7 +64,7 @@ class AIEngineer:
 
 ---
 
-## 🏆 Certifications
+## Certifications
 
 - 🎓 **Machine Learning Specialization / CS229** — Stanford University, 2027
 - 🎓 **CS50's Introduction to AI with Python** — Harvard University, 2027
