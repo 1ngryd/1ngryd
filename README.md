@@ -25,8 +25,8 @@
 class AIEngineer:
     def __init__(self):
         self.name = "Ingryd"
-        self.role = "ML Engineer at Company X"
-        self.education = "Computer Science - University Y"
+        self.role = "AI/ML Engineer at Company XXXXXX"
+        self.education = "Computer Science - University FIAP"
         self.location = "Brazil"
         self.languages = ["Portuguese (native)", "English (fluent)", "Spanish (intermediate)"]
         self.current_focus = ["LLMs and RAG", "MLOps", "Computer Vision"]
