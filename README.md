@@ -32,8 +32,8 @@ class AIEngineer:
         self.current_focus = ["LLMs and RAG", "MLOps", "Computer Vision"]
         self.curiosity = "Exploring AI agents and multi-agent systems"
 
-    def mission(self):
-        return "Using AI to drive real impact in healthcare and education"
+     def mission(self):
+        return "Using AI to solve real problems and make a positive impact"
 ```
 
 ---
