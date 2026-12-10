@@ -66,10 +66,10 @@ class AIEngineer:
 
 ## Certifications
 
-- 🎓 **Machine Learning Specialization / CS229** — Stanford University, 2027
-- 🎓 **CS50's Introduction to AI with Python** — Harvard University, 2027
-- 🎓 **Introduction to Deep Learning (6.S191)** — MIT, 2027
-- 🎓 **Elements of AI** — University of Helsinki, 2027
+- 🎓 **Machine Learning Specialization / CS229** — Stanford University, 2026
+- 🎓 **CS50's Introduction to AI with Python** — Harvard University, 2026
+- 🎓 **Introduction to Deep Learning (6.S191)** — MIT, 2026
+- 🎓 **Elements of AI** — University of Helsinki, 2026
 
 ---
 
