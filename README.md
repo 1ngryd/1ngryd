@@ -6,15 +6,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=620&lines=Building+AI+systems+that+actually+work;Turning+data+into+intelligent+decisions" alt="Typing SVG" />
 </a>
 
-<br/>
-
-![Location](https://img.shields.io/badge/📍-Brazil-7C3AED?style=for-the-badge)
-![Views](https://komarev.com/ghpvc/?username=1ngryd&label=Profile%20views&color=7C3AED&style=for-the-badge)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/1ngryd/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello.ingryd@gmail.com)
-[![Substack](https://img.shields.io/badge/Substack-FF6719?style=for-the-badge&logo=substack&logoColor=white)](https://1ngryd.substack.com)
-
 </div>
 
 ---
