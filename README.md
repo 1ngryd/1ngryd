@@ -59,8 +59,8 @@ class AIEngineer:
 
 | Project | Description | Technologies |
 |---|---|---|
-|  **[Neural Archaeology]** | [A system that attempts to reconstruct a neural network's internal thought process during a prediction.] | `[PyTorch]` `[Transformers]` `[Mechanistic Interpretability]` `[Python]` |
-|  **[Digital Fossils]** | [A tool that preserves the history of AI models.] | `[MLflow]` `[PyTorch]` `[embeddings]` `[databases]` |
+| 🔹 **Neural Archaeology** | A system that attempts to reconstruct a neural network's internal thought process during a prediction. | `PyTorch` `Transformers` `Mechanistic Interpretability` `Python` |
+| 🔹 **Digital Fossils** | A tool that preserves the history of AI models. | `MLflow` `PyTorch` `Embeddings` `Databases` |
 
 ---
 
