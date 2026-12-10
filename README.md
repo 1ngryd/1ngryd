@@ -27,7 +27,7 @@ class AIEngineer:
         self.name = "Ingryd"
         self.role = "ML Engineer at Company X"
         self.education = "Computer Science - University Y"
-        self.location = "Brasília, DF, Brazil"
+        self.location = "Brazil"
         self.languages = ["Portuguese (native)", "English (fluent)", "Spanish (intermediate)"]
         self.current_focus = ["LLMs and RAG", "MLOps", "Computer Vision"]
         self.curiosity = "Exploring AI agents and multi-agent systems"
@@ -59,8 +59,8 @@ class AIEngineer:
 
 | Project | Description | Technologies |
 |---|---|---|
-| 🔹 **[PROJECT NAME 1]** | [ONE-LINE DESCRIPTION: problem solved + result] | `[TECH 1]` `[TECH 2]` |
-| 🔹 **[PROJECT NAME 2]** | [ONE-LINE DESCRIPTION: problem solved + result] | `[TECH 1]` `[TECH 2]` |
+| 🔹 **[Neural Archaeology]** | [A system that attempts to reconstruct a neural network's internal thought process during a prediction.] | `[TECH 1]` `[TECH 2]` |
+| 🔹 **[Digital Fossils]** | [A tool that preserves the history of AI models.] | `[TECH 1]` `[TECH 2]` |
 
 ---
 
